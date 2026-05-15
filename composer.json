@@ -16,6 +16,12 @@
             "homepage": "http://bjyoungblood.com/"
         }
     ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/scoumbourdis/laminas-db"
+        }
+    ],
     "require": {
         "php": "8.5.*",
         "laminas/laminas-db": "dev-I-51993"
